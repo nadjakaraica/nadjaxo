@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XO3 - Klasična</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="game-page" data-theme="classic">
+    <div class="animated-background">
+        <div class="floating-symbol">X</div>
+        <div class="floating-symbol">O</div>
+        <div class="floating-symbol">♥</div>
+        <div class="floating-symbol">X</div>
+        <div class="floating-symbol">O</div>
+    </div>
+
+    <div class="game-container">
+        <div class="game-header">
+            <h2>Klasična Tema</h2>
+            <div class="current-player">
+                Na potezu: <span id="playerTurn">X</span>
+            </div>
+        </div>
+
+        <div class="game-board" id="gameBoard">
+            <div class="cell" data-index="0"></div>
+            <div class="cell" data-index="1"></div>
+            <div class="cell" data-index="2"></div>
+            <div class="cell" data-index="3"></div>
+            <div class="cell" data-index="4"></div>
+            <div class="cell" data-index="5"></div>
+            <div class="cell" data-index="6"></div>
+            <div class="cell" data-index="7"></div>
+            <div class="cell" data-index="8"></div>
+        </div>
+
+        <div class="game-footer">
+            <div class="scoreboard">
+                <div class="score-item">
+                    <span class="score-label">Igrač X</span>
+                    <span class="score-value" id="scoreX">0</span>
+                </div>
+                <div class="score-item">
+                    <span class="score-label">Igrač O</span>
+                    <span class="score-value" id="scoreO">0</span>
+                </div>
+            </div>
+
+            <div class="button-group">
+                <button class="game-button" onclick="restartRound()">Nova Runda</button>
+                <button class="game-button secondary" onclick="backToThemes()">Promijeni Temu</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal za pobjedu -->
+    <div class="modal" id="winModal">
+        <div class="modal-content">
+            <h2 id="winMessage">🎉 Pobijedio X!</h2>
+            <button class="game-button" onclick="closeModal()">Nastavi</button>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>

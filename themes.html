@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Izaberi Temu</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="themes-page">
+    <div class="animated-background">
+        <div class="floating-symbol">X</div>
+        <div class="floating-symbol">O</div>
+        <div class="floating-symbol">♥</div>
+        <div class="floating-symbol">X</div>
+        <div class="floating-symbol">O</div>
+    </div>
+
+    <button class="music-toggle playing" id="musicBtn" onclick="toggleMusic()">🔊</button>
+
+    <div class="content-wrapper">
+        <h1 class="main-title">Izaberi Temu</h1>
+
+        <div class="themes-container">
+            <div class="theme-card" onclick="selectTheme('classic')">
+                <div class="theme-icons">
+                    <span>✖️</span>
+                    <span>⭕</span>
+                </div>
+                <h3>Klasična</h3>
+                <p>Tradicionalni X i O</p>
+            </div>
+
+            <div class="theme-card" onclick="selectTheme('space')">
+                <div class="theme-icons">
+                    <span>🚀</span>
+                    <span>🌙</span>
+                </div>
+                <h3>Svemir</h3>
+                <p>Raketa vs Mjesec</p>
+            </div>
+
+            <div class="theme-card" onclick="selectTheme('nature')">
+                <div class="theme-icons">
+                    <span>🌸</span>
+                    <span>🍃</span>
+                </div>
+                <h3>Priroda</h3>
+                <p>Cvijet vs List</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>

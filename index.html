@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XO</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="home-page">
+    <div class="animated-background">
+        <div class="floating-symbol">X</div>
+        <div class="floating-symbol">O</div>
+        <div class="floating-symbol">♥</div>
+        <div class="floating-symbol">X</div>
+        <div class="floating-symbol">O</div>
+    </div>
+
+    <button class="music-toggle" id="musicBtn" onclick="toggleMusic()">🔇</button>
+
+    <div class="content-wrapper">
+        <h1 class="main-title">XO IGRA</h1>
+        <p class="subtitle">Strategija sa samo 3 poteza!</p>
+
+        <div class="info-box">
+            <h2>📖 Kako se igra?</h2>
+            <ul>
+                <li>Igrači X i O igraju naizmjenično</li>
+                <li>Svaki igrač može imati <strong>maksimalno 3 poteza</strong> na tabli</li>
+                <li>Kada postaviš 4. potez, <strong>prvi nestaje</strong></li>
+                <li>Pobjeđuje ko prvi napravi <strong>3 u nizu</strong></li>
+                <li>Nema nerješenog rezultata - igra traje dok neko ne pobijedi!</li>
+            </ul>
+        </div>
+
+        <button class="start-button" onclick="goToThemes()">
+            Započni Igru
+        </button>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
